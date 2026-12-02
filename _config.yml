@@ -23,8 +23,9 @@ logo: assets/images/huffmanheritagelogos/Huffman-Heritage-Restoration-Logo-and-I
 email: huffmanheritagerestoration@gmail.com 
 phone: "604604604"
 description: >- # this means to ignore newlines until "baseurl:"
-  Building and restoring houses for over 20 years we take great pride and joy in 
-  restoring and maintaining the beautiful character houses built by our predecessors.
+  A local, skilled carpenter specializing in the careful restoration of heritage homes.
+  With over 20 years of experience, we take great pride in preserving the craftsmanship
+  and character of the homes built by our predecessors.
 baseurl: "" # the subpath of your site, e.g. /blog
 url: "" # the base hostname & protocol for your site, e.g. http://example.com
 twitter_username: jekyllrb
