@@ -61,3 +61,7 @@ exclude: ['./README.md']
 #   - vendor/cache/
 #   - vendor/gems/
 #   - vendor/ruby/
+
+# Silence Sass deprecation warnings coming from the remote theme's own files
+sass:
+  quiet_deps: true
