@@ -1,0 +1,12 @@
+{%- comment -%}
+  Usage: {% include contact-link.html type="email" %}  or  type="phone"
+  The value is stored reversed and filled in by the script at the bottom of
+  the layout, which also sets the mailto: / tel: link. Scrapers that don't run
+  JavaScript only see the reversed text. Works on GitHub Pages (no plugin needed).
+{%- endcomment -%}
+{%- if include.type == "phone" -%}
+  {%- assign contact_value = site.phone | strip -%}
+{%- else -%}
+  {%- assign contact_value = site.email | strip -%}
+{%- endif -%}
+<a class="contact-link" data-type="{{ include.type }}" data-contact="{{ contact_value | split: "" | reverse | join: "" }}"></a>

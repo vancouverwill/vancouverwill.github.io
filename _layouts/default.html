@@ -55,8 +55,8 @@
       </nav>
 
       <ul class="contact">
-        <li>{{ site.email | mailObfuscate }} </li>
-        <li>{{ site.phone | mailObfuscate }} </li>
+        <li>{% include contact-link.html type="email" %}</li>
+        <li>{% include contact-link.html type="phone" %}</li>
       </ul>
 
         {% if site.show_downloads %}
@@ -72,9 +72,28 @@
       {{ content }}
 
       </section>
-      <footer>
+      <footer class="site-footer">
+        <p class="footer-name">{{ site.title }}</p>
+        <p class="footer-contact">
+          {% include contact-link.html type="email" %}
+          <span class="sep" aria-hidden="true">&middot;</span>
+          {% include contact-link.html type="phone" %}
+        </p>
       </footer>
     </div>
+    <script>
+      (function () {
+        var links = document.querySelectorAll("a[data-contact]");
+        for (var i = 0; i < links.length; i++) {
+          var a = links[i];
+          var value = a.getAttribute("data-contact").split("").reverse().join("");
+          a.textContent = value;
+          a.href = a.getAttribute("data-type") === "phone"
+            ? "tel:" + value.replace(/[^0-9+]/g, "")
+            : "mailto:" + value;
+        }
+      })();
+    </script>
     <script src="{{ "/assets/js/scale.fix.js" | relative_url }}"></script>
   </body>
 </html>
