@@ -20,7 +20,7 @@ images:
 ---
 
 
-<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nunc consequat lorem vel eros volutpat egestas. Nunc commodo ligula at libero ullamcorper scelerisque. Nulla a loborti.</p>
+<p>Heritage homes were built by people who took their time, and they deserve the same care today. We are a local carpenter focused on preserving the character of older houses, doing quality work that is built to last rather than replaced in a few years.</p>
 
 <div class="demo">
 <ul id="lightSlider">
@@ -32,13 +32,6 @@ images:
 </ul>
 </div>
 
-<p>Phasellus venenatis tristique vestibulum. Proin non malesuada diam. Integer mi mauris, semper eget aliquet at, fermentum et purus. Donec efficitur vestibulum ex non consectetur. Sed dictum at purus nec luctus. Sed aliquam enim nec ex consequat, non congue nibh maximus. Suspendisse potenti. Morbi luctus nunc mauris, eu varius arcu viverra varius.</p>
+<p>Our approach is simple: repair before replacing. Wherever the original material can be saved, we save it &mdash; splicing in new wood where it has rotted, rebuilding profiles to match, and finishing the work properly so it holds up for decades. Repairing instead of tearing out keeps good timber out of the landfill and keeps the history of the house intact.</p>
 
-
-
-
-
-
-
-
-
+<p>See our <a href="{{ '/services/restoration-projects/' | relative_url }}">restoration projects</a> for columns and windows, or our <a href="{{ '/services/large-projects/' | relative_url }}">larger projects</a> for arbors and decks.</p>
