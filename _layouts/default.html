@@ -41,17 +41,23 @@
 
         <p>{{ site.description | default: site.github.project_tagline }}</p>
 
-      <ul>
+      <nav class="site-nav" aria-label="Main">
+        {% for item in site.data.navigation %}
+          {% if item.children %}
+            <span class="nav-label">{{ item.title }}</span>
+            {% for child in item.children %}
+              <a class="sub" href="{{ child.url | relative_url }}"{% if page.url == child.url %} aria-current="page"{% endif %}>{{ child.title }}</a>
+            {% endfor %}
+          {% else %}
+            <a href="{{ item.url | relative_url }}"{% if page.url == item.url %} aria-current="page"{% endif %}>{{ item.title }}</a>
+          {% endif %}
+        {% endfor %}
+      </nav>
+
+      <ul >
         <li>{{ site.email | mailObfuscate }} </li>
         <li>{{ site.phone | mailObfuscate }} </li>
       </ul>
-        <!-- {% if site.github.is_project_page %}
-        <p class="view"><a href="{{ site.github.repository_url }}">View the Project on GitHub <small>{{ site.github.repository_nwo }}</small></a></p>
-        {% endif %} -->
-
-        <!-- {% if site.github.is_user_page %}
-        <p class="view"><a href="{{ site.github.owner_url }}">View My GitHub Profile</a></p>
-        {% endif %} -->
 
         {% if site.show_downloads %}
         <ul class="downloads">
