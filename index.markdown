@@ -8,8 +8,8 @@ images:
   - image_path: /assets/images/arbor2%20Large.jpeg
     thumb_image_path: /assets/images/arbor2%20Small.jpeg
     title: Arbor
-  - image_path: /assets/images/deck_finished_1%20Large.jpeg
-    thumb_image_path: /assets/images/deck_finished_1%20Small.jpeg
+  - image_path: /assets/images/deck_finished_combined%20Large.jpeg
+    thumb_image_path: /assets/images/deck_finished_combined%20Small.jpeg
     title: Finished deck
   - image_path: /assets/images/pillar_3%20Large.jpeg
     thumb_image_path: /assets/images/pillar_3%20Small.jpeg
