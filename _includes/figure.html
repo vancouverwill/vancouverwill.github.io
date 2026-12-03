@@ -1,0 +1,12 @@
+{%- comment -%}
+  Usage: {% include figure.html img="arbor1" shape="tall" caption="..." alt="..." pos="center 40%" %}
+  img   = file name in assets/images without " Large.jpeg"
+  shape = tall (3:4, default) | wide (4:3)
+  pos   = optional CSS object-position used when the photo is cropped to fit
+{%- endcomment -%}
+<figure class="photo {{ include.shape | default: 'tall' }}">
+  <div class="frame">
+    <img src="{{ '/assets/images/' | append: include.img | append: '%20Large.jpeg' | relative_url }}" alt="{{ include.alt | default: include.caption }}" loading="lazy" style="object-position: {{ include.pos | default: 'center' }}">
+  </div>
+  {% if include.caption %}<figcaption>{{ include.caption }}</figcaption>{% endif %}
+</figure>

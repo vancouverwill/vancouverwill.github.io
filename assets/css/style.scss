@@ -22,3 +22,47 @@ img {
   height: auto;
   max-width: 100%;
 }
+
+/* ---------- Site navigation ---------- */
+.site-nav { margin: 0 0 20px; font-family: Georgia, "Times New Roman", serif; }
+.site-nav a, .site-nav .nav-label { display: block; padding: 3px 0; }
+.site-nav .nav-label { margin-top: 6px; color: #8b6b2e; font-size: 12px; letter-spacing: .12em; text-transform: uppercase; }
+.site-nav .sub { padding-left: 12px; border-left: 2px solid #d8cdb2; margin-left: 2px; }
+.site-nav a[aria-current="page"] { font-weight: bold; color: #3b4a3a; }
+
+/* ---------- Service pages (heritage styling) ---------- */
+.services section { color: #3a3833; font-family: Georgia, "Times New Roman", serif; line-height: 1.65; }
+.services section h1, .services section h2, .services section h3 { font-family: Georgia, "Times New Roman", serif; color: #2b2a26; font-weight: normal; }
+.services section h1 { font-size: 38px; letter-spacing: .01em; margin: 0 0 14px; }
+.services section h2 { font-size: 25px; margin: 8px 0 10px; }
+.services section h3 { font-size: 13px; letter-spacing: .14em; text-transform: uppercase; color: #8b6b2e; margin: 26px 0 10px; }
+.services .eyebrow { margin: 0 0 4px; font-size: 12px; letter-spacing: .2em; text-transform: uppercase; color: #8b6b2e; }
+.services .lede { font-size: 19px; font-style: italic; color: #4a463e; margin-bottom: 8px; }
+.services .ornament { margin: 30px 0 22px; text-align: center; color: #8b6b2e; font-size: 20px; line-height: 1; }
+.services .ornament::before, .services .ornament::after { content: ""; display: inline-block; width: 28%; height: 0; vertical-align: middle; border-top: 3px double #cdbf9c; margin: 0 14px; }
+.services .next { margin-top: 36px; padding-top: 14px; border-top: 1px solid #ddd3bb; font-style: italic; }
+.services section a { color: #3b4a3a; text-decoration: underline; text-decoration-color: #b99a55; }
+
+.photo-row { display: flex; gap: 12px; margin: 14px 0 6px; }
+.photo-row.triptych { gap: 8px; }
+.photo { flex: 1; min-width: 0; margin: 0; }
+.photo .frame { padding: 5px; background: #fffdf8; border: 1px solid #d8cdb2; box-shadow: 0 2px 6px rgba(60, 45, 20, .15); }
+.photo .frame img { display: block; width: 100%; object-fit: cover; }
+.photo.tall .frame img { aspect-ratio: 3 / 4; }
+.photo.wide .frame img { aspect-ratio: 4 / 3; }
+.photo figcaption { margin-top: 6px; text-align: center; font-size: 13px; font-style: italic; color: #6b6558; line-height: 1.35; }
+
+@media print, screen and (max-width: 480px) {
+  .photo-row { flex-direction: column; }
+}
+
+/* The theme pins the sidebar with position: fixed, so on short windows anything
+   below the fold can't be reached. Let the sidebar scroll on its own instead. */
+@media screen and (min-width: 961px) {
+  header {
+    max-height: calc(100vh - 60px);
+    overflow-y: auto;
+    padding-right: 10px;
+    box-sizing: border-box;
+  }
+}
